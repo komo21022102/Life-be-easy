@@ -1,12 +1,6 @@
 /* =========================================================
    生活可以輕鬆點｜淡水北新路・小餐館
    ========================================================= */
-@font-face {
-  /* 若電腦已安裝 Figma 用的「辰宇落雁體」就直接使用，否則改用霞鶩文楷 */
-  font-family: "Hand";
-  src: local("Chenyuluoyan Thin Monospaced"), local("Chenyuluoyan-Thin-Monospaced"), local("Chenyuluoyan");
-}
-
 :root {
   --bg: #f4f2ef;
   --ink: #1c1c1c;
@@ -18,7 +12,6 @@
   --red: #a8261c;
   --line: #e3e1dd;
   --muted: rgba(28, 28, 28, .5);
-  --font-hand: "Hand", "LXGW WenKai TC", "Kaiti TC", serif;
   --font-sans: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
   --font-serif: "Noto Serif TC", "Songti TC", serif;
   --ease: cubic-bezier(.22, .61, .36, 1);
@@ -105,16 +98,17 @@ ul, ol { list-style: none; }
   color: var(--brown);
 }
 .intro__name {
-  font-family: var(--font-hand);
-  font-size: clamp(40px, 9vw, 64.67px);
-  line-height: 1.5;
-  letter-spacing: -2px;
-  display: flex;
+  display: block;
+  width: min(391px, 82vw);
+  height: auto;
+  overflow: visible;
+  margin: 2px 0 20px;
 }
-.intro__name span {
-  display: inline-block;
+.intro__name path {
   opacity: 0;
-  transform: translateY(24px) rotate(-6deg);
+  transform-box: fill-box;
+  transform-origin: center;
+  transform: translateY(14px) rotate(-6deg);
   animation: charIn .8s var(--ease) forwards;
   animation-delay: calc(var(--i) * 90ms + 150ms);
 }
@@ -122,7 +116,7 @@ ul, ol { list-style: none; }
   display: flex;
   align-items: center;
   gap: 11px;
-  margin-top: -14px;
+  margin-top: 0;
   font-family: var(--font-serif);
   font-weight: 600;
   font-size: clamp(20px, 4vw, 27px);
@@ -178,13 +172,8 @@ ul, ol { list-style: none; }
   gap: 12px;
   font-weight: normal;
 }
-.sec-title__zh {
-  font-family: var(--font-hand);
-  font-size: 40px;
-  line-height: 60px;
-  color: var(--brown);
-  letter-spacing: -1px;
-}
+.sec-title__zh { display: flex; align-items: center; min-height: 60px; }
+.sec-title__zh img { display: block; height: 35px; width: auto; }
 .sec-title__en {
   font-weight: 500;
   font-size: 12px;
@@ -216,7 +205,7 @@ ul, ol { list-style: none; }
   border-top: 1px solid var(--line);
   padding: 28px 0 24px;
 }
-.menu__panel .sec-title { margin-bottom: 8px; }
+.menu__panel .sec-title { margin-bottom: 8px; justify-content: center; }
 .menu__grid {
   display: grid;
   grid-template-columns: 290fr 300fr 340fr;
@@ -586,7 +575,7 @@ ul, ol { list-style: none; }
   .nav__list { padding-inline: 12px; }
   .hero { grid-template-columns: 1fr; }
   .hero__img { aspect-ratio: 4 / 3; }
-  .sec-title__zh { font-size: 34px; }
+  .sec-title__zh img { height: 30px; }
   .btn-group { gap: 10px; }
   .btn { flex: 1 1 auto; padding-inline: 16px; }
   .addons { gap: 16px; }
@@ -597,4 +586,14 @@ ul, ol { list-style: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }

@@ -1,9 +1,6 @@
 (() => {
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 標題逐字進場 */
-  document.querySelectorAll('.intro__name span').forEach((el, i) => el.style.setProperty('--i', i));
-
   /* 捲動進場（同一群組內依序延遲） */
   const reveals = document.querySelectorAll('.reveal');
   const groups = new Map();
