@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>生活可以輕鬆點｜淡水北新路・小餐館</title>
+  <meta name="description" content="藏在淡水北新路巷子裡的小餐館，現炒滷味、午間定食。新北市淡水區北新路184巷120號1樓，TEL 02-2621 2739。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 導覽列 -->
+  <header class="nav" id="top">
+    <nav aria-label="主選單">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#about"><span class="zh">關於我們</span><span class="en">About</span></a></li>
+        <li><a class="nav__link" href="#menu"><span class="zh">餐點一覽</span><span class="en">Menu</span></a></li>
+        <li><a class="nav__link" href="#visit"><span class="zh">來訪資訊</span><span class="en">Visit</span></a></li>
+        <li><a class="nav__link" href="#faq"><span class="zh">常見問題</span><span class="en">FAQ</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 主視覺標題 -->
+  <section class="intro container">
+    <h1 class="intro__title">
+      <span class="intro__name" aria-label="生活可以輕鬆點"><span>生</span><span>活</span><span>可</span><span>以</span><span>輕</span><span>鬆</span><span>點</span></span>
+      <span class="intro__sub"><i class="intro__line"></i>現炒滷味<i class="intro__line"></i></span>
+    </h1>
+    <p class="intro__band reveal">
+      藏在淡水北新路巷子裡的小餐館，老闆是一個留著小鬍子、很有美味堅持的主廚<br class="br-md">
+      經歷了走遍中西餐擔任大廚，最後落腳在淡水這邊提供「美味炒滷味」～
+    </p>
+  </section>
+
+  <main>
+    <!-- 主視覺圖片 -->
+    <section class="hero container reveal" aria-label="店面與招牌餐點">
+      <figure class="hero__img hero__img--shop"><img src="assets/hero.jpg" alt="生活可以輕鬆點店面外觀"></figure>
+      <figure class="hero__img hero__img--food"><img src="assets/hero-bg.jpg" alt="招牌現炒滷味"></figure>
+    </section>
+
+    <!-- 關於我們 -->
+    <section class="about container" id="about">
+      <div class="about__inner">
+        <h2 class="sec-title reveal"><span class="sec-title__zh">關於我們</span><span class="sec-title__en">About</span></h2>
+        <p class="about__text reveal">
+          不趕時間，不用多想。一碗熱呼呼的餐點<br>
+          一個可以慢慢坐下來的位置，讓忙碌的一天有個喘口氣的地方。
+        </p>
+      </div>
+    </section>
+
+    <!-- 餐點一覽 -->
+    <section class="menu container" id="menu">
+      <div class="menu__panel">
+        <h2 class="sec-title reveal"><span class="sec-title__zh">餐點一覽</span><span class="sec-title__en">Menu</span></h2>
+
+        <div class="menu__grid">
+          <!-- 輕鬆午食 -->
+          <article class="menu-card reveal">
+            <header class="menu-card__head"><h3>輕鬆午食</h3><span>Lunch Specials</span></header>
+            <div class="menu-card__body">
+              <p class="menu-card__unit">NT$</p>
+              <ul class="dish-list">
+                <li><div><strong>蔥鹽舒肥雞胸飯</strong><small>Sous-vide chicken breast rice with scallion salt</small></div><b>130</b></li>
+                <li><div><strong>滷香豬腱飯</strong><small>Braised pork shank rice</small></div><b>150</b></li>
+                <li><div><strong>牛肉壽喜燒飯</strong><small>Beef sukiyaki rice</small></div><b>160</b></li>
+              </ul>
+              <p class="menu-card__note"><span class="k">供應時段</span>｜午間限定定食</p>
+            </div>
+          </article>
+
+          <!-- 招牌炒滷 -->
+          <article class="menu-card reveal">
+            <header class="menu-card__head"><h3>招牌炒滷</h3><span>Signature Chaolu</span></header>
+            <div class="menu-card__body">
+              <table class="flavor-table">
+                <thead><tr><th>口味 Flavour</th><th>套餐NT$</th><th>炒滷味NT$</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>雞肉</strong><small>舒肥雞胸 / Chicken</small></td><td>180</td><td>200</td></tr>
+                  <tr><td><strong>豬肉</strong><small>滷香豬腱 / Pork</small></td><td>180</td><td>200</td></tr>
+                  <tr><td><strong>牛肉</strong><small>牛五花 / Beef</small></td><td>200</td><td>220</td></tr>
+                </tbody>
+              </table>
+              <div class="menu-card__note menu-card__note--list">
+                <p><span class="k">套餐飲料</span>＋麵 / 冬粉 / 白飯（三選一）</p>
+                <p><span class="k">基底</span>：豆乾、素雞、百頁豆腐、海帶結、油豆腐、高麗菜</p>
+                <p><span class="k">辣度</span>：不辣 / 小辣 / 中辣 / 大辣</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 加點 -->
+          <article class="menu-card reveal">
+            <header class="menu-card__head"><h3>加點</h3><span>Add-ons</span></header>
+            <div class="menu-card__body addons">
+              <ul class="addon-list">
+                <li class="addon-list__unit">NT$</li>
+                <li><span>經典炒滷（不含肉）</span><b>120</b></li>
+                <li><span>滷豬腱</span><b>40</b></li>
+                <li><span>十三香舒肥雞胸</span><b>40</b></li>
+                <li><span>牛五花</span><b>50</b></li>
+                <li><span>豆乾</span><b>20</b></li>
+                <li><span>素雞</span><b>20</b></li>
+                <li><span>海帶結</span><b>20</b></li>
+                <li><span>油豆腐</span><b>20</b></li>
+              </ul>
+              <ul class="addon-list">
+                <li class="addon-list__unit">NT$</li>
+                <li><span>百頁豆腐</span><b>20</b></li>
+                <li><span>青花菜</span><b>30</b></li>
+                <li><span>玉米筍</span><b>30</b></li>
+                <li><span>金針菇</span><b>20</b></li>
+                <li><span>高麗菜</span><b>20</b></li>
+                <li><span>蒸煮麵</span><b>20</b></li>
+                <li><span>冬粉</span><b>20</b></li>
+                <li><span>白飯</span><b>20</b></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu__min reveal">低消：一份套餐或招牌炒滷；加點區不單獨提供</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery__item reveal"><img src="assets/food-1.jpg" alt="午間定食與炒滷味" loading="lazy"></figure>
+        <figure class="gallery__item reveal"><img src="assets/food-2.jpg" alt="現炒滷味套餐" loading="lazy"></figure>
+        <figure class="gallery__item gallery__item--sq reveal"><img src="assets/food-3.jpg" alt="牛肉炒滷味" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- 來訪資訊 -->
+    <section class="visit container" id="visit">
+      <div class="sec-border">
+        <h2 class="sec-title reveal"><span class="sec-title__zh">來訪資訊</span><span class="sec-title__en">Visit</span></h2>
+        <div class="visit__grid">
+          <div class="visit__info reveal">
+            <dl class="info-list">
+              <dt>ADDRESS 地址</dt>
+              <dd>新北市淡水區北新路184巷120號1樓</dd>
+              <dt>TEL 電話</dt>
+              <dd><a href="tel:+886226212739">02-2621 2739</a></dd>
+              <dt>Time 營業時間</dt>
+              <dd>午間｜11:00-14:00（上午輕食午餐）<br>晚間｜17:00-22:00（晚間炒滷味）</dd>
+            </dl>
+            <div class="btn-group">
+              <a class="btn btn--dark" href="https://maps.app.goo.gl/Pfk49TcrJzkWdAW26" target="_blank" rel="noopener">Google 地圖</a>
+              <a class="btn" href="https://www.facebook.com/profile.php?id=61596789280556" target="_blank" rel="noopener">Facebook</a>
+              <button class="btn" type="button" data-open-guide aria-haspopup="dialog">圖解地圖</button>
+            </div>
+          </div>
+          <div class="visit__map reveal">
+            <iframe title="生活可以輕鬆點 Google 地圖位置"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.3431511143126!2d121.44759267479617!3d25.177487332500043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442afe7a8cca10b%3A0xf895be8ce1b42200!2z55Sf5rS75Y-v5Lul6LyV6ayG6bue!5e1!3m2!1szh-TW!2stw!4v1796116298105!5m2!1szh-TW!2stw"
+              loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 常見問題 -->
+    <section class="faq container" id="faq">
+      <div class="sec-border">
+        <h2 class="sec-title reveal"><span class="sec-title__zh">常見問題</span><span class="sec-title__en">FAQ</span></h2>
+        <div class="faq__list">
+          <details class="faq-item reveal" open>
+            <summary>生活可以輕鬆點在哪裡？<i class="faq-item__icon" aria-hidden="true"></i></summary>
+            <div class="faq-item__body"><p>位於新北市淡水區北新路184巷120號1樓，在淡水北新路的社區巷內。<br>如果是進入到牌樓，可以上樓梯到3樓。</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>營業時間是幾點？<i class="faq-item__icon" aria-hidden="true"></i></summary>
+            <div class="faq-item__body"><p>午間｜11:00-14:00（上午輕食午餐）<br>晚間｜17:00-22:00（晚間炒滷味）</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>如何訂位或聯絡？<i class="faq-item__icon" aria-hidden="true"></i></summary>
+            <div class="faq-item__body"><p>可來電 <a href="tel:+886226212739">02 2621 2739</a>，或透過 <a href="https://www.facebook.com/profile.php?id=61596789280556" target="_blank" rel="noopener">Facebook 粉絲專頁</a>私訊。目前座位數不多喔！</p></div>
+          </details>
+          <details class="faq-item reveal">
+            <summary>有提供外帶嗎？<i class="faq-item__icon" aria-hidden="true"></i></summary>
+            <div class="faq-item__body"><p>有，可撥打電話 <a href="tel:+886226212739">02 2621 2739</a> 訂購。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="footer__name">生活可以輕鬆點</p>
+        <p class="footer__en">Easy.Life Tamsui</p>
+      </div>
+      <div class="footer__info">
+        <p>新北市淡水區北新路184巷120號1樓</p>
+        <p><a href="tel:+886226212739">TEL 02 2621 2739</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 回到頁首 -->
+  <a class="to-top" href="#top" aria-label="回到頁首">
+    <img src="assets/icon-top.svg" alt="" width="14" height="18">
+    <span>TOP</span>
+  </a>
+
+  <!-- 圖解地圖彈跳視窗 -->
+  <div class="modal" id="guide" role="dialog" aria-modal="true" aria-labelledby="guide-title" hidden>
+    <div class="modal__backdrop" data-close-guide></div>
+    <div class="modal__panel" tabindex="-1">
+      <div class="modal__head">
+        <h2 id="guide-title">圖解地圖｜怎麼走到店裡</h2>
+        <button class="modal__close" type="button" data-close-guide aria-label="關閉圖解地圖">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <ol class="guide">
+        <li class="guide__step guide__step--1">
+          <p class="guide__cap">北新路182巷走到底</p>
+          <div class="guide__pic">
+            <img src="assets/guide-1.jpg" alt="北新路182巷街景，沿巷子直走到底">
+            <span class="guide__num">1</span>
+            <span class="guide__arrow a1"><img src="assets/arrow-1.svg" alt=""></span>
+          </div>
+        </li>
+        <li class="guide__step guide__step--2">
+          <p class="guide__cap">看到巷子右轉直走&gt;右轉</p>
+          <div class="guide__pic">
+            <img src="assets/guide-2.jpg" alt="看到小巷子後右轉直走，再右轉">
+            <span class="guide__num">2</span>
+            <span class="guide__arrow a2"><span><img src="assets/arrow-2.svg" alt=""></span></span>
+          </div>
+        </li>
+        <li class="guide__step guide__step--3">
+          <div class="guide__pic">
+            <img src="assets/guide-3.jpg" alt="看到水泥建築後左轉">
+            <span class="guide__num">3</span>
+            <span class="guide__arrow a3"><span><img src="assets/arrow-3.svg" alt=""></span></span>
+          </div>
+          <p class="guide__cap">看到水泥建築左轉</p>
+        </li>
+        <li class="guide__step guide__step--4">
+          <div class="guide__pic">
+            <img src="assets/guide-4.jpg" alt="進入建築物後走樓梯上到3樓">
+            <span class="guide__num">4</span>
+            <span class="guide__arrow a4"><span><img src="assets/arrow-4.svg" alt=""></span></span>
+          </div>
+          <p class="guide__cap">建築物上去&gt;3樓</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
