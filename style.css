@@ -395,7 +395,12 @@ ul, ol { list-style: none; }
 .footer__inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
 .footer__name { font-weight: 900; font-size: 22px; line-height: 41.8px; letter-spacing: 2.2px; }
 .footer__en, .footer__info p { padding-top: 6px; font-size: 13px; line-height: 24.7px; color: rgba(244, 242, 239, .65); }
-.footer__info a { text-decoration: none; transition: color .3s; }
+.footer__info a {
+  text-decoration: none;
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: color .3s, background-size .35s var(--ease);
+}
+.footer__info a:hover { background-size: 100% 1px; }
 .footer__info a:hover { color: #fff; }
 
 /* ---------- 回到頁首 ---------- */
