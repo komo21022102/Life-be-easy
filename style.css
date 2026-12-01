@@ -89,7 +89,8 @@ ul, ol { list-style: none; }
 .nav__link.is-active .en { color: var(--accent); }
 
 /* ---------- 標題區 ---------- */
-.intro { padding-top: 17px; padding-bottom: 17px; }
+.intro { padding-top: 36px; padding-bottom: 28px; }
+.intro-band { padding-top: 24px; }
 .intro__title {
   display: flex;
   flex-direction: column;
@@ -135,7 +136,6 @@ ul, ol { list-style: none; }
 .intro__line:first-child { transform-origin: right; }
 .intro__line:last-child { transform-origin: left; }
 .intro__band {
-  margin-top: 18px;
   padding: 7px 16px;
   background: var(--deep);
   color: #fff;
