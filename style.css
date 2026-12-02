@@ -300,7 +300,7 @@ ul, ol { list-style: none; }
 .addon-list li { display: flex; justify-content: space-between; gap: 8px; font-size: 15px; line-height: 21px; padding: 1px 0; white-space: nowrap; }
 .addon-list__unit { justify-content: flex-end !important; font-size: 12px !important; color: #4c3a2d; margin-bottom: 4px; }
 
-.menu__min { text-align: center; font-size: 15px; line-height: 28.5px; margin-top: 26px; }
+.menu__min { text-align: center; font-size: 15px; font-weight: 700; line-height: 28.5px; margin-top: 26px; }
 
 .gallery {
   display: grid;
