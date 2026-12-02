@@ -89,7 +89,40 @@ ul, ol { list-style: none; }
 .nav__link.is-active .en { color: var(--accent); }
 
 /* ---------- 標題區 ---------- */
-.intro { padding-top: 36px; padding-bottom: 28px; }
+.intro { position: relative; padding-top: 36px; padding-bottom: 28px; }
+
+/* 右上角快速連結 icon */
+.quick-links {
+  position: absolute;
+  top: 18px;
+  right: var(--pad);
+  display: flex;
+  gap: 6px;
+  z-index: 2;
+}
+.quick-link {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--brown);
+  cursor: pointer;
+  transition: background-color .3s, color .3s, transform .3s var(--ease);
+}
+.quick-link svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.quick-link:hover { background: rgba(139, 84, 61, .1); color: var(--accent); transform: translateY(-2px); }
+.quick-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .intro-band { padding-top: 24px; }
 .intro__title {
   display: flex;
@@ -714,6 +747,7 @@ ul, ol { list-style: none; }
 }
 
 @media (max-width: 600px) {
+  .quick-links { position: static; justify-content: flex-end; margin: -24px -8px 4px 0; }
   .notice { margin-top: 48px; }
   .notice__card { padding: 32px 18px 26px; border-top-width: 3px; }
   .notice__title { font-size: 31px; gap: 10px; letter-spacing: 3.5px; }
