@@ -123,6 +123,9 @@ ul, ol { list-style: none; }
 }
 .quick-link:hover { background: rgba(139, 84, 61, .1); color: var(--accent); transform: translateY(-2px); }
 .quick-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.quick-links--footer { position: static; margin: -4px 0 8px -9px; }
+.quick-links--footer .quick-link { color: rgba(244, 242, 239, .75); }
+.quick-links--footer .quick-link:hover { color: #fff; background: rgba(244, 242, 239, .12); }
 .intro-band { padding-top: 24px; }
 .intro__title {
   display: flex;
@@ -748,6 +751,7 @@ ul, ol { list-style: none; }
 
 @media (max-width: 600px) {
   .quick-links { position: static; justify-content: flex-end; margin: -24px -8px 4px 0; }
+  .quick-links--footer { justify-content: flex-start; margin: 4px 0 6px -9px; }
   .notice { margin-top: 48px; }
   .notice__card { padding: 32px 18px 26px; border-top-width: 3px; }
   .notice__title { font-size: 31px; gap: 10px; letter-spacing: 3.5px; }
