@@ -139,7 +139,7 @@ ul, ol { list-style: none; }
 .intro-band { padding-top: 28px; }
 .intro__band {
   padding: 7px 16px;
-  background: var(--deep);
+  background: var(--menu);
   color: #fff;
   font-weight: 500;
   font-size: 16px;
