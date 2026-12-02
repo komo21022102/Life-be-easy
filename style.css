@@ -205,7 +205,7 @@ ul, ol { list-style: none; }
   border-top: 1px solid var(--line);
   padding: 28px 0 24px;
 }
-.menu__panel .sec-title { margin-bottom: 8px; justify-content: center; }
+.menu__panel .sec-title { margin-top: -10px; margin-bottom: 34px; justify-content: center; }
 .menu__grid {
   display: grid;
   grid-template-columns: 290fr 300fr 340fr;
@@ -242,7 +242,6 @@ ul, ol { list-style: none; }
   letter-spacing: 1.5px;
   white-space: nowrap;
   box-shadow: 0 4px 10px rgba(64, 21, 6, .12);
-  animation: bubbleFloat 2.8s ease-in-out infinite;
 }
 .menu-bubble::after {
   content: "";
@@ -256,13 +255,8 @@ ul, ol { list-style: none; }
   border-bottom: 1.5px solid var(--menu);
   transform: rotate(45deg) skew(8deg, 8deg);
 }
-.menu-bubble--night { color: var(--red); border-color: var(--red); animation-delay: -1.4s; }
+.menu-bubble--night { color: var(--red); border-color: var(--red); }
 .menu-bubble--night::after { border-color: var(--red); }
-@keyframes bubbleFloat {
-  0%, 100% { transform: translateY(0) rotate(-2deg); }
-  50% { transform: translateY(-5px) rotate(1deg); }
-}
-.menu-card:hover .menu-bubble { animation-play-state: paused; }
 .menu-card__head h3 { font-size: 18px; line-height: 27px; font-weight: 700; letter-spacing: 0; }
 .menu-card__head span { font-size: 12px; color: #f7efe9; letter-spacing: 0; }
 .menu-card__body { padding: 6px 16px 12px; color: #1f1f1f; letter-spacing: 0; }
