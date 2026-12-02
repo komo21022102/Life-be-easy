@@ -464,8 +464,30 @@ ul, ol { list-style: none; }
 /* ---------- Footer ---------- */
 .footer { margin-top: 40px; background: var(--deep); color: var(--bg); padding: 56px 0 64px; }
 .footer__inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
-.footer__name { font-weight: 900; font-size: 22px; line-height: 41.8px; letter-spacing: 2.2px; }
-.footer__en, .footer__info p { padding-top: 6px; font-size: 13px; line-height: 24.7px; color: rgba(244, 242, 239, .65); }
+.footer__logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  text-decoration: none;
+  transition: opacity .3s;
+}
+.footer__logo:hover { opacity: .85; }
+.footer__logo:focus-visible { outline: 2px solid var(--gold); outline-offset: 6px; }
+.footer__logo-name { display: block; width: 260px; max-width: 70vw; height: auto; }
+.footer__logo-sub {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 2.5px;
+  line-height: 1.4;
+}
+.footer__logo-sub i { display: block; width: 28px; height: 1px; background: currentColor; }
+.footer__info p { padding-top: 6px; font-size: 13px; line-height: 24.7px; color: rgba(244, 242, 239, .65); }
 .footer__info a {
   text-decoration: none;
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
