@@ -138,9 +138,11 @@ ul, ol { list-style: none; }
 .quick-links--footer .quick-link:hover { color: #fff; background: rgba(244, 242, 239, .12); }
 .intro-band { padding-top: 28px; }
 .intro__band {
-  padding: 7px 16px;
-  background: var(--menu);
-  color: #fff;
+  padding: 12px 8px;
+  background: none;
+  color: var(--deep);
+  border-top: 1.5px solid var(--deep);
+  border-bottom: 1.5px solid var(--deep);
   font-weight: 500;
   font-size: 16px;
   line-height: 26.6px;
