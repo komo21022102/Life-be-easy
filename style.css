@@ -303,6 +303,7 @@ ul, ol { list-style: none; }
   color: var(--gold);
 }
 .info-list dt:not(:first-child) { margin-top: 24px; }
+.closed-day { color: var(--red); font-weight: 700; }
 .info-list dd { font-weight: 500; font-size: 16px; line-height: 30.4px; }
 .info-list a { text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s var(--ease); }
 .info-list a:hover { background-size: 100% 1px; }
