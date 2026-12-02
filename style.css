@@ -754,7 +754,6 @@ ul, ol { list-style: none; }
 .hours-card__tel:hover b { background-size: 100% 1px; color: var(--accent); }
 .hours-card__tel:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 
-.notice__foot { margin-top: 20px; text-align: center; font-size: 14px; color: var(--muted); letter-spacing: 1.5px; }
 
 @media (max-width: 960px) {
   .notice__body { grid-template-columns: 1fr; gap: 22px; }
@@ -789,8 +788,7 @@ ul, ol { list-style: none; }
   .hours-card__list > div { gap: 14px; }
   .hours-card__tel { margin-top: 14px; padding: 14px 0 0; padding-left: 0; border-left: 0; border-top: 1px solid rgba(139, 84, 61, .35); }
   .hours-card__tel b { font-size: 21px; }
-  .notice__foot { font-size: 13px; margin-top: 16px; }
-}
+  }
 
 /* =========================================================
    RWD
