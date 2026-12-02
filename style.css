@@ -600,14 +600,14 @@ ul, ol { list-style: none; }
 .hours-card {
   position: sticky;
   top: 90px;
-  background: var(--deep);
-  color: var(--bg);
+  background: #f7f6f4;
+  color: var(--brown);
+  border: 1.5px solid var(--accent);
   border-radius: 6px;
-  padding: 26px 26px 22px;
-  box-shadow: 0 14px 30px rgba(64, 21, 6, .18);
+  padding: 24px 24px 20px;
 }
 .hours-card__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.hours-card__top h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; letter-spacing: 2px; }
+.hours-card__top h3 { font-family: var(--font-serif); font-weight: 600; font-size: 20px; letter-spacing: 2px; color: var(--deep); }
 .hours-card__off {
   background: var(--red);
   color: #fff;
@@ -616,32 +616,49 @@ ul, ol { list-style: none; }
   letter-spacing: 1.5px;
   padding: 4px 12px;
   border-radius: 999px;
-  box-shadow: 0 0 0 0 rgba(168, 38, 28, .6);
   animation: offPulse 2.6s ease-out infinite;
 }
-@keyframes offPulse { 0% { box-shadow: 0 0 0 0 rgba(255, 255, 255, .35); } 70%, 100% { box-shadow: 0 0 0 10px rgba(255, 255, 255, 0); } }
-.hours-card__list { margin-top: 16px; }
-.hours-card__list > div { display: flex; align-items: baseline; gap: 18px; padding: 6px 0; }
-.hours-card__list dt { flex: none; font-size: 13px; letter-spacing: 2px; color: rgba(244, 242, 239, .7); }
-.hours-card__list dd { font-size: 30px; font-weight: 500; letter-spacing: 1px; font-variant-numeric: tabular-nums; line-height: 1.2; }
-.hours-card__list dd span { margin: 0 4px; opacity: .6; }
+@keyframes offPulse { 0% { box-shadow: 0 0 0 0 rgba(168, 38, 28, .35); } 70%, 100% { box-shadow: 0 0 0 9px rgba(168, 38, 28, 0); } }
+.hours-card__list { margin-top: 14px; }
+.hours-card__list > div { display: flex; align-items: center; gap: 16px; padding: 8px 0; }
+.hours-card__list > div + div { border-top: 1px dashed rgba(139, 84, 61, .3); }
+.hours-card__list dt {
+  flex: none;
+  min-width: 58px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--accent);
+  line-height: 1.35;
+}
+.hours-card__list dt small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: rgba(91, 75, 66, .75);
+}
+.hours-card__list dd { font-size: 28px; font-weight: 500; letter-spacing: 1px; font-variant-numeric: tabular-nums; line-height: 1.2; color: var(--deep); white-space: nowrap; }
+.hours-card__list dd span { margin: 0 3px; color: var(--accent); }
 .hours-card__tel {
   display: block;
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid rgba(244, 242, 239, .2);
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(139, 84, 61, .35);
   text-decoration: none;
+  color: var(--deep);
 }
-.hours-card__tel span { display: block; font-size: 12px; letter-spacing: 2px; color: rgba(244, 242, 239, .7); }
+.hours-card__tel span { display: block; font-size: 12px; letter-spacing: 2px; color: var(--accent); }
 .hours-card__tel b {
   display: inline-block;
   margin-top: 2px;
   font-size: 22px;
   letter-spacing: 1.5px;
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
-  transition: background-size .35s var(--ease);
+  transition: background-size .35s var(--ease), color .3s;
 }
-.hours-card__tel:hover b { background-size: 100% 1px; }
+.hours-card__tel:hover b { background-size: 100% 1px; color: var(--accent); }
 .hours-card__tel:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 
 .notice__foot { margin-top: 28px; text-align: center; font-size: 14px; color: var(--muted); letter-spacing: 1.5px; }
@@ -658,7 +675,7 @@ ul, ol { list-style: none; }
   }
   .hours-card__top { grid-area: top; }
   .hours-card__list { grid-area: list; }
-  .hours-card__tel { grid-area: tel; margin-top: 16px; padding-top: 0; padding-left: 24px; border-top: 0; border-left: 1px solid rgba(244, 242, 239, .2); }
+  .hours-card__tel { grid-area: tel; margin-top: 16px; padding-top: 0; padding-left: 24px; border-top: 0; border-left: 1px solid rgba(139, 84, 61, .35); }
 }
 
 @media (max-width: 600px) {
@@ -673,8 +690,9 @@ ul, ol { list-style: none; }
   .notice-item h3 { font-size: 16px; }
   .notice-item p { font-size: 14.5px; line-height: 1.8; }
   .hours-card { display: block; padding: 22px 20px 18px; }
-  .hours-card__list dd { font-size: 26px; }
-  .hours-card__tel { margin-top: 14px; padding: 14px 0 0; padding-left: 0; border-left: 0; border-top: 1px solid rgba(244, 242, 239, .2); }
+  .hours-card__list dd { font-size: 25px; }
+  .hours-card__list > div { gap: 14px; }
+  .hours-card__tel { margin-top: 14px; padding: 14px 0 0; padding-left: 0; border-left: 0; border-top: 1px solid rgba(139, 84, 61, .35); }
   .hours-card__tel b { font-size: 21px; }
   .notice__foot { font-size: 13px; margin-top: 22px; }
 }
